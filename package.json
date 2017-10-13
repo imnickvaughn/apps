@@ -4,7 +4,7 @@
   "author": "Tony Findeisen <tony@spreadshirt.net>",
   "description": "A library to easily implement spreadshirt applications into websites",
   "scripts": {
-    "build": "grunt"
+    "build": "node init && grunt"
   },
   "repository": {
     "type": "git",
